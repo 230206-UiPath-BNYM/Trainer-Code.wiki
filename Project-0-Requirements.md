@@ -39,6 +39,6 @@ You're an entrepreneur that provides shopping services to a select clientele (i.
 
 Note: _any requirement with the \* is a stretch requirement_
 
-The prize for best project gets to choose my bg, group with highest cummulative score on the project chooses my zoom filter
+The prize for best project gets to choose my bg
 
 ---
