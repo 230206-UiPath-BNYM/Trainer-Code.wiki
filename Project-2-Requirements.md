@@ -25,6 +25,6 @@ You'll create a project proposal as a team that includes mvp features in the the
 * Git Practice/Process (merge/code review practice/branch protection)
 * Coding Convention/Practice
 * Communication standard
- * Which medium are you going to use to communicate?
- * At what frequency?
- * Who's managing the kanban board?
+  * Which medium are you going to use to communicate?
+  * At what frequency?
+  * Who's managing the kanban board?
